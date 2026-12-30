@@ -13,6 +13,10 @@ Windows may say it doesn't know the app, because it isn't signed.
 
 `version.txt` holds the newest version's number, size and SHA-256 checksum. Font and icon licenses are in `LICENSES.txt`.
 
+## New in 3.3.2
+
+- When a song has no synced lyrics, the message says so for five seconds and then fades away. The song card gets smaller, too.
+
 ## New in 3.3.1
 
 - **Fits the song:** Glowline reads the whole lyrics, works out the mood (Love, Sad, Party, Power, Dreamy or Prayer) and changes colors, movement and lights to match. It isn't always right, so you can also choose the mood yourself.
